@@ -53,9 +53,9 @@ dependencies {
 
 
     //RETROFIT DEPENDENCY
-    implementation("com.squareup.retrofit2:retrofit:3.0.0")
-    implementation("com.squareup.retrofit2:converter-gson:3.0.0")
-    implementation("com.google.code.gson:gson:3.0.0")
+    implementation("com.squareup.retrofit2:retrofit:2.9.0")
+    implementation("com.squareup.retrofit2:converter-gson:2.9.0")
+    implementation("com.google.code.gson:gson:2.9.0")
 
 
     //ROOM DATABASE DEPENDENCY
@@ -84,6 +84,7 @@ dependencies {
 
     // Saved state module for ViewModel
     implementation("androidx.lifecycle:lifecycle-viewmodel-savedstate:$lifecycle_version")
-
+    //SHimmer effect layout
+    implementation("com.facebook.shimmer:shimmer:0.5.0")
 
 }
