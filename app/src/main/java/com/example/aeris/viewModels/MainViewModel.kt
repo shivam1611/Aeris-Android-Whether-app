@@ -19,7 +19,7 @@ class MainViewModel(private val weatherRepository: WeatherRepository) : ViewMode
         viewModelScope.launch(Dispatchers.IO) {
             weatherRepository.getWeather(
                 apiKey = "c2479d6587724b909ed65314241306",
-                location = "new york"
+                location = "Kotdwara"
             )
             _isLoading.postValue(false)
         }
