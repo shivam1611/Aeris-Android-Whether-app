@@ -45,7 +45,6 @@ dependencies {
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
     implementation(libs.androidx.activity)
-    implementation("com.google.android.material:material:1.5.0")
     implementation(libs.androidx.constraintlayout)
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
@@ -87,4 +86,6 @@ dependencies {
     //SHimmer effect layout
     implementation("com.facebook.shimmer:shimmer:0.5.0")
 
+//    Material theme dependency
+    implementation("com.google.android.material:material:1.12.0")
 }

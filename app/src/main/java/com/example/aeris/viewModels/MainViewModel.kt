@@ -1,6 +1,7 @@
 package com.example.aeris.viewModels
 
 import androidx.lifecycle.LiveData
+import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.aeris.R
@@ -11,12 +12,16 @@ import kotlinx.coroutines.launch
 
 class MainViewModel(private val weatherRepository: WeatherRepository) : ViewModel() {
 
+    private val _isLoading = MutableLiveData<Boolean>()
+    val isLoading: LiveData<Boolean> get() = _isLoading
     init {
+        _isLoading.postValue(true)
         viewModelScope.launch(Dispatchers.IO) {
             weatherRepository.getWeather(
                 apiKey = "c2479d6587724b909ed65314241306",
-                location = "london"
+                location = "new york"
             )
+            _isLoading.postValue(false)
         }
     }
 
